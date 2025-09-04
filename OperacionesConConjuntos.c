@@ -79,8 +79,8 @@ void diferenciaSimetricaC (int conjuntoA[], int tamanoA, int conjuntoB[], int ta
 }
 
 int main(){
-int conjuntoA[]= {1,2,3,4,5}; //dar los valores del conjunto
-int conjuntoB[]= {4,5,6,7,8}; //valores conjunto B
+int conjuntoA[]= {1, 2, 3, 4, 5};; //dar los valores del conjunto
+int conjuntoB[]= {4, 5, 6, 7, 8}; //valores conjunto B
 
 int tamanoA= sizeof(conjuntoA)/sizeof(conjuntoA[0]); //obtener el tamaño del conjunto A
 int tamanoB= sizeof(conjuntoB)/sizeof(conjuntoB[0]); //obtener el tamaño del conjunto B
@@ -90,9 +90,10 @@ int interseccionAB[50], tamanoInterseccionAB; //areglo para la interseccion de A
 int diferenciaAB[50], tamanoDiferenciaAB; //arreglo para la diferencia de A y B, y su tamaño
 int diferenciaSimetricaAB[50], tamanoDiferenciaSimetricaAB; //arreglo para la diferencia simetrica de A y B, y su tamaño
 
-printf("Conjunta A:");
+printf("Conjunto A:");
 mostrarConjunto(conjuntoA, tamanoA);
-printf("\nConjunta B:");
+
+printf("\nConjunto B:");
 mostrarConjunto(conjuntoB, tamanoB);
 
 unionC(conjuntoA, tamanoA, conjuntoB, tamanoB, &tamanoUnionAB, unionAB); //obtener el valor de la union
