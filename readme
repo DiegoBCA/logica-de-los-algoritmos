@@ -1,1 +1,37 @@
-Matematicas Discretas
+<div align="center">
+  <h1>🧮 Algorithm Logic & Discrete Mathematics</h1>
+  <p><strong>C implementations of fundamental discrete math and formal language concepts.</strong></p>
+
+  [![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](#)
+  [![Discrete Math](https://img.shields.io/badge/Discrete-Mathematics-blue?style=for-the-badge)](#)
+</div>
+
+---
+
+## 🚀 Overview
+
+This repository contains C programs that demonstrate fundamental concepts in **Discrete Mathematics** and **Automata Theory / Formal Languages**. It was built to algorithmically solve standard mathematical and computational problems, such as set operations and binary string validation.
+
+## 📂 Included Programs
+
+### 1. Set Operations (`OperacionesConConjuntos.c`)
+This program performs classic set theory operations on predefined integer arrays (Set A and Set B). It calculates and prints:
+- **Union (A ∪ B)**: Elements in A or B.
+- **Intersection (A ∩ B)**: Elements in both A and B.
+- **Difference (A - B)**: Elements in A but not in B.
+- **Symmetric Difference (A △ B)**: Elements in either A or B, but not both.
+
+### 2. Formal Language String Validation (`Validaciondecadenas.c`)
+A string validator that checks if a user-provided binary string (consisting of `{0,1}`) belongs to specific regular languages. It supports three predefined formal languages:
+- **L₁ = 0⁺ ∪ 11⁺**: Strings of all `0`s (at least one) or all `1`s (at least two).
+- **L₂ = 0 1 0\***: Strings containing exactly one `1`, preceded by at least one `0`, and followed by any number of `0`s.
+- **L₃ = 000 ∪ 1\***: The exact string `000` or a string consisting entirely of `1`s (including the empty string).
+
+## 💻 How to Compile and Run
+
+Make sure you have a C compiler (like GCC) installed on your system.
+
+### Compiling and Running Set Operations:
+```bash
+gcc OperacionesConConjuntos.c -o Conjuntos
+./Conjuntos
